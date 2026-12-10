@@ -1,5 +1,5 @@
 # 💫 About Me:
-<br>I'm an Applied Mathematics and Computer Science student, pursuing a minor in Data Science.<br><br>My interests lie at the intersection of mathematical modeling, machine learning, statistics, and scalable computing, with a focus on building data-driven solutions grounded in rigorous mathematical reasoning.<br><br>I'm also interested in quantitative finance and economics, exploring how computational and statistical methods can help understand complex systems, uncover patterns, and support informed decision-making.<br><br>
+<br>I'm an Applied Mathematics and Computer Science student, pursuing a minor in Data Science.<br><br>My interests lie at the intersection of mathematical modeling, machine learning, statistics, and scalable computing, with a focus on building data-driven solutions grounded in rigorous mathematical reasoning.<br><br>
 
 
 ## 🌐 Socials:
